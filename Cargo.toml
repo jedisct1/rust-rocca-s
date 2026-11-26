@@ -6,7 +6,6 @@ authors = ["Frank Denis <github@pureftpd.org>"]
 description = "ROCCA-S authenticated encryption (AEAD) with AES-based cipher rounds, 256-bit keys, and no_std support"
 keywords = ["rocca", "rocca-s", "aead", "encryption", "aes"]
 license = "MIT"
-homepage = "https://github.com/jedisct1/rust-rocca"
 repository = "https://github.com/jedisct1/rust-rocca"
 categories = ["no-std", "cryptography"]
 readme = "README.md"
